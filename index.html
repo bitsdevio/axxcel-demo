@@ -227,7 +227,7 @@ h1 .tag>span{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.
 .panel button:focus-visible{outline-offset:-5px}
 .lbl{display:flex;align-items:center;gap:11px}
 .lamp{flex:none;width:12px;height:12px;border-radius:50%;background:#8A96A5;box-shadow:inset 0 1px 2px rgba(0,0,0,.45),0 1px 0 #fff;transition:background .25s,box-shadow .35s}
-[aria-selected=true] .lamp{background:#FF8A2B;box-shadow:0 0 0 3px rgba(242,122,31,.26),0 0 16px 3px rgba(242,122,31,.85)}
+[aria-selected=true] .lamp{background:#12A5EC;box-shadow:0 0 0 3px rgba(41,168,224,.28),0 0 16px 3px rgba(41,168,224,.9)}
 /* knob: printed ticks, bezel, then the cap that turns */
 .knob{position:relative;width:118px;height:118px;border-radius:50%;background:repeating-conic-gradient(from -1.2deg,#5D6B7E 0 2.4deg,transparent 2.4deg 30deg);-webkit-mask:none}
 .knob::before{content:"";position:absolute;inset:8px;border-radius:50%;background:#E6EBF0}
@@ -236,20 +236,20 @@ h1 .tag>span{display:block;overflow:hidden;padding-bottom:.14em;margin-bottom:-.
 .cap::before{content:"";position:absolute;left:50%;top:-5px;bottom:-5px;width:24px;margin-left:-12px;border-radius:9px;background:linear-gradient(90deg,#7F8B99,#F8FAFB 34%,#CBD3DB 64%,#76828F);box-shadow:0 4px 8px rgba(20,32,54,.4)}
 .cap::after{content:"";position:absolute;left:50%;top:1px;width:5px;height:22px;margin-left:-2.5px;border-radius:3px;background:var(--navy);transition:background .3s}
 .panel button:hover .cap{transform:rotate(14deg)}
-[aria-selected=true] .cap,.panel button[aria-selected=true]:hover .cap{transform:rotate(120deg)}[aria-selected=true] .cap::after{background:var(--orange)}
+[aria-selected=true] .cap,.panel button[aria-selected=true]:hover .cap{transform:rotate(120deg)}[aria-selected=true] .cap::after{background:#0B93DB}
 /* door */
 .bar-h{height:22px;margin:20px 5% 16px;border-radius:11px;background:linear-gradient(180deg,#8D99A7,#fff 34%,#CFD7DF 56%,#7C8896);box-shadow:0 10px 14px rgba(20,32,54,.34)}
-.glass{position:relative;overflow:hidden;border-radius:10px;background:#060D1B;box-shadow:inset 0 0 0 3px #1A2536,inset 0 14px 34px rgba(0,0,0,.8)}
-.glass::before{content:"";position:absolute;inset:0;background:radial-gradient(76% 120% at 84% 108%,rgba(255,138,43,.66),rgba(214,84,12,.3) 42%,transparent 72%),radial-gradient(60% 70% at 78% -12%,rgba(255,196,120,.3),transparent 70%)}
+.glass{position:relative;overflow:hidden;border-radius:10px;background:#061029;box-shadow:inset 0 0 0 3px #1A2536,inset 0 14px 34px rgba(0,0,0,.8)}
+.glass::before{content:"";position:absolute;inset:0;background:radial-gradient(34% 58% at 84% 112%,rgba(150,226,255,.6),transparent 72%),radial-gradient(78% 125% at 84% 110%,rgba(41,168,224,.66),rgba(24,92,196,.42) 44%,transparent 74%),radial-gradient(60% 70% at 78% -12%,rgba(88,160,235,.26),transparent 70%)}
 .glass::after{content:"";position:absolute;inset:0;background:linear-gradient(112deg,rgba(255,255,255,.1),rgba(255,255,255,.02) 26%,transparent 26.2%);pointer-events:none}
-.racks{position:absolute;left:54%;right:-4%;top:0;bottom:0;background:repeating-linear-gradient(180deg,transparent 0 84px,rgba(255,196,140,.34) 84px 87px),repeating-linear-gradient(90deg,transparent 0 34px,rgba(255,196,140,.09) 34px 36px);-webkit-mask:linear-gradient(90deg,transparent,#000 45%);mask:linear-gradient(90deg,transparent,#000 45%)}
+.racks{position:absolute;left:54%;right:-4%;top:0;bottom:0;background:repeating-linear-gradient(180deg,transparent 0 84px,rgba(176,224,250,.32) 84px 87px),repeating-linear-gradient(90deg,transparent 0 34px,rgba(176,224,250,.09) 34px 36px);-webkit-mask:linear-gradient(90deg,transparent,#000 45%);mask:linear-gradient(90deg,transparent,#000 45%)}
 .says{position:relative;z-index:1;display:grid}
 .say{grid-area:1/1;display:grid;grid-template-columns:1fr 250px;gap:30px;align-items:center;padding:52px 60px 54px}
 .say h3{font-size:clamp(2.3rem,4vw,3.5rem);line-height:1;color:#fff}
 .say p{margin-top:16px;font-size:1.28rem;line-height:1.5;color:#EDF2F9;max-width:38ch}
 .say ul{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
-.say li{border:1.5px solid rgba(255,206,160,.62);background:rgba(6,13,27,.5);border-radius:6px;padding:7px 14px;font-weight:600}
-.big-i{display:grid;place-items:center;color:#FFE3C8;filter:drop-shadow(0 0 22px rgba(255,138,43,.85))}
+.say li{border:1.5px solid rgba(150,212,244,.6);background:rgba(6,13,27,.5);border-radius:6px;padding:7px 14px;font-weight:600}
+.big-i{display:grid;place-items:center;color:#E9F7FF;filter:drop-shadow(0 0 22px rgba(41,168,224,.95))}
 .big-i .ico{width:190px;height:190px;stroke-width:.85}
 html:not(.js) .say{grid-area:auto}
 .js .say{visibility:hidden;opacity:0;transition:opacity .22s,visibility 0s .22s}.js .say.on{visibility:visible;opacity:1;transition:opacity .45s .12s,visibility 0s}
@@ -388,7 +388,7 @@ form .btn{width:100%}
   .js .ticket.rv{transform:translateY(46px) rotate(4deg)}.js .ticket.rv.in{transform:rotate(1.1deg)}
   .glass.lit::before{animation:ignite .85s ease-out both}
   .js .say.on h3{animation:rise .5s .1s both}.js .say.on p{animation:rise .5s .18s both}.js .say.on li{animation:rise .45s calc(.26s + var(--i,0)*70ms) both}
-  .say.on .big-i [pathLength]{stroke-dasharray:1;animation:draw 1s .2s cubic-bezier(.5,0,.2,1) both}
+  .say.on .big-i [pathLength]{stroke-dasharray:1.06;animation:draw 1s .2s cubic-bezier(.5,0,.2,1) both}
   .js .gantry.rv{opacity:1;transform:none}
   .js .gantry .truss{transform:translateX(-101%);transition:transform .9s cubic-bezier(.3,.7,.2,1)}.js .gantry.in .truss{transform:none}
   .js .gantry .post{transform:translateY(100%);transition:transform .8s cubic-bezier(.2,.8,.2,1)}.js .gantry.in .post{transform:none}
@@ -415,7 +415,7 @@ form .btn{width:100%}
 @keyframes sheen{from{transform:translateX(-160%) skewX(-13deg)}to{transform:translateX(560%) skewX(-13deg)}}
 @keyframes sheen2{from{transform:translateX(-160%) skewX(-13deg)}to{transform:translateX(560%) skewX(-13deg)}}
 @keyframes ignite{0%{opacity:.1}18%{opacity:.75}30%{opacity:.35}55%{opacity:1.15}100%{opacity:1}}
-@keyframes draw{from{stroke-dashoffset:1}to{stroke-dashoffset:0}}
+@keyframes draw{from{stroke-dashoffset:1.06}to{stroke-dashoffset:0}}
 @keyframes drift{from{transform:translateY(-6%)}to{transform:translateY(6%)}}
 
 @media (max-width:1180px){
