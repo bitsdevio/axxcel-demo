@@ -1,5 +1,5 @@
-# Axxcel homepage demos
+# Axxcel website demo
 
-Design demos for review. The request form does not send anything.
+Design demo for review: the homepage and all inner pages. The request form does not send anything.
 
-- Demo 1: https://bitsdevio.github.io/axxcel-demo/
+- https://bitsdevio.github.io/axxcel-demo/
